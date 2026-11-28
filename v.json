@@ -1,1 +1,1 @@
-{"code": 21, "name": "0.5.1", "apk": "app/antsbot-0.5.1.apk", "sha256": "64879786688760c2c2d9d79f3886207b652c6b3fc72d2aebd9224384a02b0d6a", "note": "診断用の招待コードで端末情報と全ログを送る"}
+{"code": 22, "name": "0.5.2", "apk": "app/antsbot-0.5.2.apk", "sha256": "6e8746a67693ea51b5ddecc347bd7e2b4df27c6b39c1306e6ba96eb4edb78b74", "note": "休止中(電池・発熱)を状態と通知で表示・更新の二重実行を防止"}
