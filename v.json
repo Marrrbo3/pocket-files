@@ -1,1 +1,1 @@
-{"code": 28, "name": "0.5.8", "apk": "app/antsbot-0.5.8.apk", "sha256": "d422e5f0ccef04875642c61a73a0eb93b2f7d055340cd0c21ac1fb71db0ee39c", "note": "建築枠が埋まるまでキューの次の建物も進める・アカウント作成の例のIDを変更"}
+{"code": 29, "name": "0.5.9", "apk": "app/antsbot-0.5.9.apk", "sha256": "9fa156aa32ce699e7a895084fd658d3e85546e8a7a59cd546caa06bf9e4edd11", "note": "建築中の行を覚えて飛ばす(同じ建物が並んでも何度も開かない)"}
