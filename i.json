@@ -14,6 +14,16 @@
    "hash": "9cf1376c45bddcb7e06aabeb93b4153b124a80d52d0eb806ef08722a6daae428",
    "expires": 0,
    "memo": "テスト2"
+  },
+  {
+   "hash": "1ada1c6ebfb8c8e9285a6433e806d5e651ebaf5a746f9684c6d5f1158594e582",
+   "expires": 0,
+   "memo": "テスト機"
+  },
+  {
+   "hash": "cc2d6a74fe6d390c574d87bd24fe556cf2f538ec93156850c4ca9d7a0d832a89",
+   "expires": 0,
+   "memo": "メイン用"
   }
  ]
 }
