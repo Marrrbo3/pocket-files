@@ -1,1 +1,1 @@
-{"code": 16, "name": "0.4.6", "apk": "app/antsbot.apk", "sha256": "adb7972b48e9e0930f2c7a318fda17271e88c9d7b8e5949c97a9e1f2335ef38a", "note": "浮きパネルの🔄を削除(アカウントは自動切り替え)"}
+{"code": 18, "name": "0.4.8", "apk": "app/antsbot-0.4.8.apk", "sha256": "188e2be7da4f452fc5a98dfa46fad7185c96896c2d542cf87acec7397e2ea966", "note": "自動更新の改善(機種ごとのインストーラー対応・失敗時はブラウザで更新)"}
