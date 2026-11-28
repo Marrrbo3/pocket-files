@@ -1,1 +1,1 @@
-{"code": 22, "name": "0.5.2", "apk": "app/antsbot-0.5.2.apk", "sha256": "6e8746a67693ea51b5ddecc347bd7e2b4df27c6b39c1306e6ba96eb4edb78b74", "note": "休止中(電池・発熱)を状態と通知で表示・更新の二重実行を防止"}
+{"code": 23, "name": "0.5.3", "apk": "app/antsbot-0.5.3.apk", "sha256": "a32cc26e4c73d7df13b705a826a29429838fa0eeebb5180bf2778c1cfbe36add", "note": "狩猟対象の名前の読み取り修正(2行の名前)・狩猟レベルを最大に"}
