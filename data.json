@@ -1,9 +1,10 @@
 {
- "v": 1,
+ "v": 2,
  "notice": "",
  "hunt.startAt": 90,
  "hunt.endAt": 19,
  "gather.startPct": 80,
  "gather.stopPct": 90,
- "gather.pinMin": 15
+ "gather.pinMin": 15,
+ "errUrl": "https://script.google.com/macros/s/AKfycbwPp9Vf0omtnQTT0WwCX27yrqEqZfMlGTHVK1mDI7vyf9eFBcO2G1FPPRTWB3O6-LKvdw/exec"
 }
