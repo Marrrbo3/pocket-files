@@ -1,1 +1,1 @@
-{"code": 15, "name": "0.4.5", "apk": "app/antsbot.apk", "sha256": "b031ed85dc26306193fb9cd8ae22b1f4c9d5ec3524a08e60215a6b0d2b3204e5", "note": "⚙にシールドON/OFF・ゲームを触ったら7秒待つ"}
+{"code": 16, "name": "0.4.6", "apk": "app/antsbot.apk", "sha256": "adb7972b48e9e0930f2c7a318fda17271e88c9d7b8e5949c97a9e1f2335ef38a", "note": "浮きパネルの🔄を削除(アカウントは自動切り替え)"}
