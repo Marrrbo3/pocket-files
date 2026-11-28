@@ -1,1 +1,1 @@
-{"code": 18, "name": "0.4.8", "apk": "app/antsbot-0.4.8.apk", "sha256": "188e2be7da4f452fc5a98dfa46fad7185c96896c2d542cf87acec7397e2ea966", "note": "自動更新の改善(機種ごとのインストーラー対応・失敗時はブラウザで更新)"}
+{"code": 19, "name": "0.4.9", "apk": "app/antsbot-0.4.9.apk", "sha256": "d5850d0de0be8656d73360d0a29a3c49534c23230fbd9f573c4ff863dcb62a0d", "note": "機種ごとの画面のずれを自動で合わせる"}
