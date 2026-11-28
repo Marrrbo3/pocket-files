@@ -1,7 +1,7 @@
 {
  "code": 11,
  "name": "0.4.1",
- "apk": "app/p-0.4.1.apk",
+ "apk": "app/antsbot.apk",
  "sha256": "c9fb54fa132f5499beb64ae7d91b9c5fbda22b64c47c698c00cdc975a5600d13",
  "note": "招待コードの即時確認・オート建築・アカウント自動切り替え・シールド確認の見直し"
 }
