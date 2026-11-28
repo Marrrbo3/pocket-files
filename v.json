@@ -1,7 +1,7 @@
 {
- "code": 4,
- "name": "0.3.1",
- "apk": "app/p-0.3.1.apk",
- "sha256": "6fcb5fffc193b4cea3a6a503201fa6a61dcee808baa5d032b351b36a619895d9",
- "note": "自動更新・招待コード・調整データに対応"
+ "code": 5,
+ "name": "0.3.2",
+ "apk": "app/p-0.3.2.apk",
+ "sha256": "2894301ea01e7fba902a6ca580afe48fb01e5b5e327f4415bc241dfe6b01d5a0",
+ "note": "更新の確認を自動で承認"
 }
