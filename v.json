@@ -1,7 +1,7 @@
 {
- "code": 12,
- "name": "0.4.2",
+ "code": 13,
+ "name": "0.4.3",
  "apk": "app/antsbot.apk",
- "sha256": "6cefe2b8a7b1d5db112a59e36ff6cf92802227ce9e1fb596b3b592d1e39b5bc0",
+ "sha256": "6b967cbd66f92fd4a13a07f68f36efbc3d5764d70a22e8d935c80bff894983de",
  "note": "アプリを開いたときにも更新を確認"
 }
