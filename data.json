@@ -1,0 +1,9 @@
+{
+ "v": 1,
+ "notice": "",
+ "hunt.startAt": 90,
+ "hunt.endAt": 19,
+ "gather.startPct": 80,
+ "gather.stopPct": 90,
+ "gather.pinMin": 15
+}

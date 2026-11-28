@@ -1,0 +1,19 @@
+{
+ "codes": [
+  {
+   "hash": "809a4e2701875ab6b5fcab7c459a38bb63cf3ea5f0b9851702b5948491663861",
+   "expires": 0,
+   "memo": "オーナー"
+  },
+  {
+   "hash": "b455a21eecff1b286eff1e34331d2e16f903865eb12f448b845d11815a9eb262",
+   "expires": 0,
+   "memo": "テスト1"
+  },
+  {
+   "hash": "9cf1376c45bddcb7e06aabeb93b4153b124a80d52d0eb806ef08722a6daae428",
+   "expires": 0,
+   "memo": "テスト2"
+  }
+ ]
+}
