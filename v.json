@@ -138,6 +138,13 @@
       "apk": "app/antsbot-0.8.0.apk",
       "sha256": "f2ca0adba0a834e60cfaacdb0fcf0c7f12545f8cc3a3dba123d6ab3b63e7b34e",
       "note": "オート進化(進化キュー・一覧の読み込み)を追加"
+    },
+    {
+      "code": 51,
+      "name": "0.8.1",
+      "apk": "app/antsbot-0.8.1.apk",
+      "sha256": "a77be2003af6e9f96a0f5feb41a9719e625a848121d6192a72922803551143c7",
+      "note": "進化: 分類を並び順と位置で開くように(文字の読み違いで別の分類を開かない)"
     }
   ]
 }
