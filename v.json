@@ -82,6 +82,13 @@
    "apk": "app/antsbot-0.7.2.apk",
    "sha256": "829f4520503cf02178b067a45030b51a9bfe028a590b3dd982afee52c345562b",
    "note": "アライアンスのヘルプ(握手)を自動で押す"
+  },
+  {
+   "code": 43,
+   "name": "0.7.3",
+   "apk": "app/antsbot-0.7.3.apk",
+   "sha256": "fd01ce795b4f8155f409e1cf247bf9cbddd5a80c4766a4f48406e7af051fa6db",
+   "note": "建物のメニューが開かない行は飛ばして次の行へ・ヘルプ自動"
   }
  ]
 }
