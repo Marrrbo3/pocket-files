@@ -131,6 +131,13 @@
       "apk": "app/antsbot-0.7.9.apk",
       "sha256": "f40506f13d5a79ef32aef26e992c945a6ccaad74c3382d96f8f5357465e2e349",
       "note": "閉じるときは×を優先(戻るキーは×が無いときだけ)・「ゲームをやめますか」は×で閉じる"
+    },
+    {
+      "code": 50,
+      "name": "0.8.0",
+      "apk": "app/antsbot-0.8.0.apk",
+      "sha256": "f2ca0adba0a834e60cfaacdb0fcf0c7f12545f8cc3a3dba123d6ab3b63e7b34e",
+      "note": "オート進化(進化キュー・一覧の読み込み)を追加"
     }
   ]
 }
