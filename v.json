@@ -1,1 +1,17 @@
-{"code": 31, "name": "0.6.1", "apk": "app/antsbot-0.6.1.apk", "sha256": "a2ff809349570fd8fb627ad0f44c13b237bb76998111a41105b1de5a59a0a89f", "note": "建て始めた行も覚える・メニュー未表示を建築中と勘違いしない・スクロール量調整・建築枠の診断ログ"}
+{
+ "code": 32,
+ "name": "0.6.2",
+ "apk": "app/antsbot-0.6.2.apk",
+ "sha256": "ebb17d43b5c08322f9a81529bbba59daca4f048c338cd3e3fdfd924bdba46775",
+ "note": "招待コードごとに使える版(最新/安定/固定)を分けられるように",
+ "stable": "0.6.2",
+ "versions": [
+  {
+   "code": 32,
+   "name": "0.6.2",
+   "apk": "app/antsbot-0.6.2.apk",
+   "sha256": "ebb17d43b5c08322f9a81529bbba59daca4f048c338cd3e3fdfd924bdba46775",
+   "note": "招待コードごとに使える版(最新/安定/固定)を分けられるように"
+  }
+ ]
+}
