@@ -47,6 +47,13 @@
    "apk": "app/antsbot-0.6.7.apk",
    "sha256": "b7b656cabb2aef9a845c6e9d565505a8c001cd4ba54e63ca415f9f44315865ac",
    "note": "時間指定の更新に対応・アップデート確認ボタン・アカウント巡回・ゲーム再起動の修正"
+  },
+  {
+   "code": 38,
+   "name": "0.6.8",
+   "apk": "app/antsbot-0.6.8.apk",
+   "sha256": "7cc846755ac1eeb9e7d7a09796a8ef018538c95d3898276dc25b2c99b9e108cc",
+   "note": "アカウント切り替え: Googleの選択画面の待ち時間を延長・詳しい記録"
   }
  ]
 }
