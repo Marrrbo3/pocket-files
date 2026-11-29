@@ -54,6 +54,13 @@
    "apk": "app/antsbot-0.6.8.apk",
    "sha256": "7cc846755ac1eeb9e7d7a09796a8ef018538c95d3898276dc25b2c99b9e108cc",
    "note": "アカウント切り替え: Googleの選択画面の待ち時間を延長・詳しい記録"
+  },
+  {
+   "code": 39,
+   "name": "0.6.9",
+   "apk": "app/antsbot-0.6.9.apk",
+   "sha256": "afd3740a8a5c0a918d9d3c05dc26b27204fd7b371fc3bf66767fda1c2263e7eb",
+   "note": "版の情報を遅れなく読む・アカウント切り替えの記録強化"
   }
  ]
 }
