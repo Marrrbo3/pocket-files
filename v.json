@@ -96,6 +96,13 @@
       "apk": "app/antsbot-0.7.4.apk",
       "sha256": "e8f8f787bcd9b71eb093e546477c5aa7b42a7cd56cf61804415350c556a8f997",
       "note": "水晶鉱坑の自動快速占拠・「基本」タブ"
+    },
+    {
+      "code": 45,
+      "name": "0.7.5",
+      "apk": "app/antsbot-0.7.5.apk",
+      "sha256": "b7115c322d2b873af28a7310c6929fe7baa0d43ccf2bab665e62112b9200293f",
+      "note": "水晶鉱坑: 建物の押す位置を修正・鉱坑画面の判定を強化"
     }
   ]
 }
