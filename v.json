@@ -75,6 +75,13 @@
    "apk": "app/antsbot-0.7.1.apk",
    "sha256": "d9dce9bdca81353a6bbb70d08282791e1b0e4d684992cc385a855717bc0af3fc",
    "note": "アカウント巡回を削除(切り替えは手動のまま)"
+  },
+  {
+   "code": 42,
+   "name": "0.7.2",
+   "apk": "app/antsbot-0.7.2.apk",
+   "sha256": "829f4520503cf02178b067a45030b51a9bfe028a590b3dd982afee52c345562b",
+   "note": "アライアンスのヘルプ(握手)を自動で押す"
   }
  ]
 }
