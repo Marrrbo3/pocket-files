@@ -68,6 +68,13 @@
    "apk": "app/antsbot-0.7.0.apk",
    "sha256": "fff5431c3235ae0e8981861ea4aa98a4a7d3348ea212c5441a88f6ed5268d07c",
    "note": "アカウント切り替え: Googleの選択画面を画面の文字で読んで選ぶ"
+  },
+  {
+   "code": 41,
+   "name": "0.7.1",
+   "apk": "app/antsbot-0.7.1.apk",
+   "sha256": "fff5431c3235ae0e8981861ea4aa98a4a7d3348ea212c5441a88f6ed5268d07c",
+   "note": "アカウント巡回を削除(切り替えは手動のまま)"
   }
  ]
 }
