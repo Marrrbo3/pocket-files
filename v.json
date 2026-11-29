@@ -110,6 +110,13 @@
       "apk": "app/antsbot-0.7.6.apk",
       "sha256": "fba52e0c61b378a0f91b2621efccf4e3017eedc61ce9fc714ac149ed1ca97ee3",
       "note": "ハキリアリの自動輸送(半分以下でMAX)・採取地のLvUPで押す位置を少し右上に"
+    },
+    {
+      "code": 47,
+      "name": "0.7.7",
+      "apk": "app/antsbot-0.7.7.apk",
+      "sha256": "0a36f85cc5878ea2018ca00660cf48c08c34e17fc20d6aca5caf618b77a89893",
+      "note": "ハキリアリ: 建物のメニューの「輸送」を見つけられるように"
     }
   ]
 }
