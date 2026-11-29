@@ -73,7 +73,7 @@
    "code": 41,
    "name": "0.7.1",
    "apk": "app/antsbot-0.7.1.apk",
-   "sha256": "fff5431c3235ae0e8981861ea4aa98a4a7d3348ea212c5441a88f6ed5268d07c",
+   "sha256": "d9dce9bdca81353a6bbb70d08282791e1b0e4d684992cc385a855717bc0af3fc",
    "note": "アカウント巡回を削除(切り替えは手動のまま)"
   }
  ]
