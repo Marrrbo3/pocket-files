@@ -33,6 +33,13 @@
    "apk": "app/antsbot-0.6.5.apk",
    "sha256": "d0164e4466177f84f5b2afe1c6c6fdd69ebc4c59e345bb05efa23e100e0a8bc5",
    "note": "アカウント巡回・ゲーム再起動(閉じる操作)の修正"
+  },
+  {
+   "code": 36,
+   "name": "0.6.6",
+   "apk": "app/antsbot-0.6.6.apk",
+   "sha256": "d91624fea69c667b2624799aa5a7d3de97189ee6e5f6274ebad18d67693ef357",
+   "note": "設定→その他にアップデート確認ボタン・アカウント巡回・ゲーム再起動の修正"
   }
  ]
 }
