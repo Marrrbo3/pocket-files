@@ -103,6 +103,13 @@
       "apk": "app/antsbot-0.7.5.apk",
       "sha256": "b7115c322d2b873af28a7310c6929fe7baa0d43ccf2bab665e62112b9200293f",
       "note": "水晶鉱坑: 建物の押す位置を修正・鉱坑画面の判定を強化"
+    },
+    {
+      "code": 46,
+      "name": "0.7.6",
+      "apk": "app/antsbot-0.7.6.apk",
+      "sha256": "fba52e0c61b378a0f91b2621efccf4e3017eedc61ce9fc714ac149ed1ca97ee3",
+      "note": "ハキリアリの自動輸送(半分以下でMAX)・採取地のLvUPで押す位置を少し右上に"
     }
   ]
 }
