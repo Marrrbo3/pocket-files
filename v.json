@@ -117,6 +117,13 @@
       "apk": "app/antsbot-0.7.7.apk",
       "sha256": "0a36f85cc5878ea2018ca00660cf48c08c34e17fc20d6aca5caf618b77a89893",
       "note": "ハキリアリ: 建物のメニューの「輸送」を見つけられるように"
+    },
+    {
+      "code": 48,
+      "name": "0.7.8",
+      "apk": "app/antsbot-0.7.8.apk",
+      "sha256": "68efea51372fb3f507f68d071b963beffa855bc5b160c87c04af6e6e777100ff",
+      "note": "中立生物孵化・働きアリの探索を追加。閉じるときは←/×を優先"
     }
   ]
 }
