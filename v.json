@@ -1,94 +1,101 @@
 {
- "code": 32,
- "name": "0.6.2",
- "apk": "app/antsbot-0.6.2.apk",
- "sha256": "ebb17d43b5c08322f9a81529bbba59daca4f048c338cd3e3fdfd924bdba46775",
- "note": "招待コードごとに使える版(最新/安定/固定)を分けられるように",
- "stable": "0.6.2",
- "versions": [
-  {
-   "code": 32,
-   "name": "0.6.2",
-   "apk": "app/antsbot-0.6.2.apk",
-   "sha256": "ebb17d43b5c08322f9a81529bbba59daca4f048c338cd3e3fdfd924bdba46775",
-   "note": "招待コードごとに使える版(最新/安定/固定)を分けられるように"
-  },
-  {
-   "code": 33,
-   "name": "0.6.3",
-   "apk": "app/antsbot-0.6.3.apk",
-   "sha256": "28e9b36dc9fbeeb430b2581b9b6b99ad7f7b36b0f53e93e0d201b7a0444360f8",
-   "note": "新デザイン(ライト/ダーク自動)・建築キューを簡潔に・優先順位の入れ替え・フリーズ時に本当に起動し直す"
-  },
-  {
-   "code": 34,
-   "name": "0.6.4",
-   "apk": "app/antsbot-0.6.4.apk",
-   "sha256": "ad2de804159b5f084f4444610ff0d16ba125560cba5ebeb7a5d482b9453cd7da",
-   "note": "アカウント巡回・ゲーム再起動の修正・フリーズ誤検知の修正・スタミナの読み直し削減"
-  },
-  {
-   "code": 35,
-   "name": "0.6.5",
-   "apk": "app/antsbot-0.6.5.apk",
-   "sha256": "d0164e4466177f84f5b2afe1c6c6fdd69ebc4c59e345bb05efa23e100e0a8bc5",
-   "note": "アカウント巡回・ゲーム再起動(閉じる操作)の修正"
-  },
-  {
-   "code": 36,
-   "name": "0.6.6",
-   "apk": "app/antsbot-0.6.6.apk",
-   "sha256": "d91624fea69c667b2624799aa5a7d3de97189ee6e5f6274ebad18d67693ef357",
-   "note": "設定→その他にアップデート確認ボタン・アカウント巡回・ゲーム再起動の修正"
-  },
-  {
-   "code": 37,
-   "name": "0.6.7",
-   "apk": "app/antsbot-0.6.7.apk",
-   "sha256": "b7b656cabb2aef9a845c6e9d565505a8c001cd4ba54e63ca415f9f44315865ac",
-   "note": "時間指定の更新に対応・アップデート確認ボタン・アカウント巡回・ゲーム再起動の修正"
-  },
-  {
-   "code": 38,
-   "name": "0.6.8",
-   "apk": "app/antsbot-0.6.8.apk",
-   "sha256": "7cc846755ac1eeb9e7d7a09796a8ef018538c95d3898276dc25b2c99b9e108cc",
-   "note": "アカウント切り替え: Googleの選択画面の待ち時間を延長・詳しい記録"
-  },
-  {
-   "code": 39,
-   "name": "0.6.9",
-   "apk": "app/antsbot-0.6.9.apk",
-   "sha256": "afd3740a8a5c0a918d9d3c05dc26b27204fd7b371fc3bf66767fda1c2263e7eb",
-   "note": "版の情報を遅れなく読む・アカウント切り替えの記録強化"
-  },
-  {
-   "code": 40,
-   "name": "0.7.0",
-   "apk": "app/antsbot-0.7.0.apk",
-   "sha256": "fff5431c3235ae0e8981861ea4aa98a4a7d3348ea212c5441a88f6ed5268d07c",
-   "note": "アカウント切り替え: Googleの選択画面を画面の文字で読んで選ぶ"
-  },
-  {
-   "code": 41,
-   "name": "0.7.1",
-   "apk": "app/antsbot-0.7.1.apk",
-   "sha256": "d9dce9bdca81353a6bbb70d08282791e1b0e4d684992cc385a855717bc0af3fc",
-   "note": "アカウント巡回を削除(切り替えは手動のまま)"
-  },
-  {
-   "code": 42,
-   "name": "0.7.2",
-   "apk": "app/antsbot-0.7.2.apk",
-   "sha256": "829f4520503cf02178b067a45030b51a9bfe028a590b3dd982afee52c345562b",
-   "note": "アライアンスのヘルプ(握手)を自動で押す"
-  },
-  {
-   "code": 43,
-   "name": "0.7.3",
-   "apk": "app/antsbot-0.7.3.apk",
-   "sha256": "fd01ce795b4f8155f409e1cf247bf9cbddd5a80c4766a4f48406e7af051fa6db",
-   "note": "建物のメニューが開かない行は飛ばして次の行へ・ヘルプ自動"
-  }
- ]
+  "code": 32,
+  "name": "0.6.2",
+  "apk": "app/antsbot-0.6.2.apk",
+  "sha256": "ebb17d43b5c08322f9a81529bbba59daca4f048c338cd3e3fdfd924bdba46775",
+  "note": "招待コードごとに使える版(最新/安定/固定)を分けられるように",
+  "stable": "0.6.2",
+  "versions": [
+    {
+      "code": 32,
+      "name": "0.6.2",
+      "apk": "app/antsbot-0.6.2.apk",
+      "sha256": "ebb17d43b5c08322f9a81529bbba59daca4f048c338cd3e3fdfd924bdba46775",
+      "note": "招待コードごとに使える版(最新/安定/固定)を分けられるように"
+    },
+    {
+      "code": 33,
+      "name": "0.6.3",
+      "apk": "app/antsbot-0.6.3.apk",
+      "sha256": "28e9b36dc9fbeeb430b2581b9b6b99ad7f7b36b0f53e93e0d201b7a0444360f8",
+      "note": "新デザイン(ライト/ダーク自動)・建築キューを簡潔に・優先順位の入れ替え・フリーズ時に本当に起動し直す"
+    },
+    {
+      "code": 34,
+      "name": "0.6.4",
+      "apk": "app/antsbot-0.6.4.apk",
+      "sha256": "ad2de804159b5f084f4444610ff0d16ba125560cba5ebeb7a5d482b9453cd7da",
+      "note": "アカウント巡回・ゲーム再起動の修正・フリーズ誤検知の修正・スタミナの読み直し削減"
+    },
+    {
+      "code": 35,
+      "name": "0.6.5",
+      "apk": "app/antsbot-0.6.5.apk",
+      "sha256": "d0164e4466177f84f5b2afe1c6c6fdd69ebc4c59e345bb05efa23e100e0a8bc5",
+      "note": "アカウント巡回・ゲーム再起動(閉じる操作)の修正"
+    },
+    {
+      "code": 36,
+      "name": "0.6.6",
+      "apk": "app/antsbot-0.6.6.apk",
+      "sha256": "d91624fea69c667b2624799aa5a7d3de97189ee6e5f6274ebad18d67693ef357",
+      "note": "設定→その他にアップデート確認ボタン・アカウント巡回・ゲーム再起動の修正"
+    },
+    {
+      "code": 37,
+      "name": "0.6.7",
+      "apk": "app/antsbot-0.6.7.apk",
+      "sha256": "b7b656cabb2aef9a845c6e9d565505a8c001cd4ba54e63ca415f9f44315865ac",
+      "note": "時間指定の更新に対応・アップデート確認ボタン・アカウント巡回・ゲーム再起動の修正"
+    },
+    {
+      "code": 38,
+      "name": "0.6.8",
+      "apk": "app/antsbot-0.6.8.apk",
+      "sha256": "7cc846755ac1eeb9e7d7a09796a8ef018538c95d3898276dc25b2c99b9e108cc",
+      "note": "アカウント切り替え: Googleの選択画面の待ち時間を延長・詳しい記録"
+    },
+    {
+      "code": 39,
+      "name": "0.6.9",
+      "apk": "app/antsbot-0.6.9.apk",
+      "sha256": "afd3740a8a5c0a918d9d3c05dc26b27204fd7b371fc3bf66767fda1c2263e7eb",
+      "note": "版の情報を遅れなく読む・アカウント切り替えの記録強化"
+    },
+    {
+      "code": 40,
+      "name": "0.7.0",
+      "apk": "app/antsbot-0.7.0.apk",
+      "sha256": "fff5431c3235ae0e8981861ea4aa98a4a7d3348ea212c5441a88f6ed5268d07c",
+      "note": "アカウント切り替え: Googleの選択画面を画面の文字で読んで選ぶ"
+    },
+    {
+      "code": 41,
+      "name": "0.7.1",
+      "apk": "app/antsbot-0.7.1.apk",
+      "sha256": "d9dce9bdca81353a6bbb70d08282791e1b0e4d684992cc385a855717bc0af3fc",
+      "note": "アカウント巡回を削除(切り替えは手動のまま)"
+    },
+    {
+      "code": 42,
+      "name": "0.7.2",
+      "apk": "app/antsbot-0.7.2.apk",
+      "sha256": "829f4520503cf02178b067a45030b51a9bfe028a590b3dd982afee52c345562b",
+      "note": "アライアンスのヘルプ(握手)を自動で押す"
+    },
+    {
+      "code": 43,
+      "name": "0.7.3",
+      "apk": "app/antsbot-0.7.3.apk",
+      "sha256": "fd01ce795b4f8155f409e1cf247bf9cbddd5a80c4766a4f48406e7af051fa6db",
+      "note": "建物のメニューが開かない行は飛ばして次の行へ・ヘルプ自動"
+    },
+    {
+      "code": 44,
+      "name": "0.7.4",
+      "apk": "app/antsbot-0.7.4.apk",
+      "sha256": "e8f8f787bcd9b71eb093e546477c5aa7b42a7cd56cf61804415350c556a8f997",
+      "note": "水晶鉱坑の自動快速占拠・「基本」タブ"
+    }
+  ]
 }
