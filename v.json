@@ -4,7 +4,7 @@
   "apk": "app/antsbot-0.6.2.apk",
   "sha256": "ebb17d43b5c08322f9a81529bbba59daca4f048c338cd3e3fdfd924bdba46775",
   "note": "招待コードごとに使える版(最新/安定/固定)を分けられるように",
-  "stable": "0.6.2",
+  "stable": "1.0.0",
   "versions": [
     {
       "code": 32,
