@@ -229,6 +229,13 @@
       "apk": "app/antsbot-0.9.3.apk",
       "sha256": "ffb3ad0d7ff8742a96360324f1febdeadc1fd7132a88c321b6069f3fa07c04b0",
       "note": "進化の木をプリセット化(形は固定、スキャンはLv・ロックだけ読む)"
+    },
+    {
+      "code": 64,
+      "name": "0.9.4",
+      "apk": "app/antsbot-0.9.4.apk",
+      "sha256": "0cbea7fba89299f23c91235e6280541c6c71b64d58d0fce1f4b6d757aaee3b09",
+      "note": "進化スキャンを高速化(画面全体を1回読んで形に当てはめる)"
     }
   ]
 }
