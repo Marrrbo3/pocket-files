@@ -222,6 +222,13 @@
       "apk": "app/antsbot-0.9.2.apk",
       "sha256": "11b5cfce6a4b12c21ab740de1f9c7f39886f21b5d66629c3b2109ca55eeb9909",
       "note": "進化の読み込み: 名前は項目ごとに狭い範囲で読む・Lv表示の読み違いに強く・古い読み方の分類は読み直す"
+    },
+    {
+      "code": 63,
+      "name": "0.9.3",
+      "apk": "app/antsbot-0.9.3.apk",
+      "sha256": "ffb3ad0d7ff8742a96360324f1febdeadc1fd7132a88c321b6069f3fa07c04b0",
+      "note": "進化の木をプリセット化(形は固定、スキャンはLv・ロックだけ読む)"
     }
   ]
 }
